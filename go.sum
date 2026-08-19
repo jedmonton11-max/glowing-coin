@@ -1,0 +1,12 @@
+github.com/go-chi/chi/v5 v5.0.10 h1:rLz5avzKpjqxrIGeQprRvCsIrPoJUN60CEu2/fs50U=
+github.com/go-chi/chi/v5 v5.0.10/go.mod h1:DslCQbL2OYiznFReuXYUUq9mjy1oDICJ5I7IlDbT/E=
+github.com/golang-jwt/jwt/v5 v5.0.0 h1:1n1XNM9hk7O9mnQoNBGolZvzebBQ7p93b6sBV/p4KY=
+github.com/golang-jwt/jwt/v5 v5.0.0/go.mod h1:pqrtFR0X4osisvujP1xtxaIelavtxTjp94+jjWpcA=
+github.com/lib/pq v1.10.9 h1:YXG7RB+JIjhP29X+OtkiDnYaXQsRKVTpJbimtVUXFFU=
+github.com/lib/pq v1.10.9/go.mod h1:AlVN5x4e4A4kCXUJN7QWhv6f89Tzj+ip41S4QlVD8g=
+github.com/google/uuid v1.5.0 h1:1mNYo3V3PzlMo7xNAYZjEUY8K3fWv4It6oren/F+0Y=
+github.com/google/uuid v1.5.0/go.mod h1:TIyPZe4MgqvfeYDBFedMoGkdin5aG0Ow0aAKqFxdbM=
+github.com/redis/go-redis/v9 v9.0.5 h1:CvzWRB6+3rsvStQCymkQ1owkTbjPhEc2k/21dV/tP8=
+github.com/redis/go-redis/v9 v9.0.5/go.mod h1:WqMKv5vnQbRuZstjONiObeqikHVJL+Z+XUPrevYXIU=
+golang.org/x/crypto v0.17.0 h1:r8bRNjWL3GshPW3gkCFER3M15I+GlsY3oakiZsks0A=
+golang.org/x/crypto v0.17.0/go.mod h1:gCAAfMLgwOJRh7CBg/31PK+CgCSYxE9DomSEtQ+5YA=
